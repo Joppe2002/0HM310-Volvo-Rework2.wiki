@@ -3,11 +3,11 @@
 This wiki page documents the progress of the Societal Factors course project. Weekly updates highlight the advancements in applying theoretical concepts to the project and the development of its recreation in Unity.
 
 ## Week 1
-In the first week the focus was on understanding the theory discussed during the lecture regarding the use-cases. Thereby downloading, installing and getting the Unity project running. 
+The focus of the first week was on understanding the use-cases that were discussed during the lecture. Another task was downloading, installing and getting the Unity project running. 
 
 ## Week 2
-Whilest figuring out how the project in Unity works, we also discussed potential and feasible use-cases amoung ourselves. The use-cases mentioned during the lectures (and covered in the textbook) are interstate driving, autonomous valet parking and full automation.
-As a group we found that one suggested use-case didn't fully capture our interest. However, there were certain aspects, such as changing lanes and environmental awareness with regards of the other (vulnerable) road users that were interesting.
+Whilest figuring out how the project in Unity works, we also discussed potential and feasible use-cases among ourselves. The use-cases mentioned during the lectures (and covered in the textbook) are interstate driving, autonomous valet parking and full automation.
+As a group we concluded that not one of the suggested use-case fully captured our interest. However, there were certain aspects, such as changing lanes and environmental awareness with regards of the other (vulnerable) road users that were interesting.
 Keeping these aspects in mind along with our own experiences, the following scenarios were created:
 
 1.  **Crossing a busy crosswalk**
@@ -45,13 +45,23 @@ In addition to the theoretical improvements, we made significant progress on the
 Regarding the Volvo project, we successfully added waypoints, and the system now has a block that follows these waypoints. The same advancements as mentioned with the Unity project will be also looked into regarding the Volvo simulator. 
 
 ## Week 6
-This week, we decided to fully focus on the Volvo project, as it proved to be more successful when starting from scratch compared to implementing the scenario in the pre-designed environment provided by the teacher.
+This week, we decided to fully focus on the Volvo project, as it proved to be more successful compared to implementing the scenario in the pre-designed environment provided by the teacher.
 
-One major setback we encountered was the size of the Volvo project, which made it too large to push to GitHub, preventing team members from accessing it. As a workaround, we decided to use OneDrive to store the project in the cloud. While this allows us to share the project, the drawback is that it can't be directly opened via the cloud, and we are still working on resolving that issue.
+One major setback we encountered was the size of the Volvo project, which made it too large to push to GitHub, preventing other team members from accessing it. As a workaround, we decided to use OneDrive to store the project in the cloud. While this allows us to share the project, the drawback is that it can't be directly opened via the cloud, and we are still working on resolving that issue.
 
 In the meantime, we continue to work on getting the autonomous vehicle to switch lanes between two sets of waypoints, both in the Volvo simulator and teacher's simulation environment.
 
 ## Week 7
+We had a major breakthrough in making the Volvo project accesible. Joppe succesfully managed moved the project folders to a new GitHub repository, which made the project accessible to the rest of the team. This significantly accelerated the progress in recreating the scenario in Unity. 
+
+In addition to the already-present Volvo, we added a Tesla to represents the AV, along with a truck that drives in the AV’s initial lane at a lower speed. 
+We first tested the lane-changing method in a standalone environment, which proved to be succesful and was then implemented in the final scenario. The lane change is based on the AV's waypoint set, with introducing an x-axis offset to simulate a shift to the left lane.
+
+Initially, lane changing was triggered by a button press, but this has now been changed to occur based on a threshold distance between the AV and the Volvo. This new trigger was successfully integrated, eliminating the need for a manual button press.
+
+Another aspect we took into account was how safe the driver of the Volvo feels when the AV changes lanes. This was monitored by logging when the driver pressed a button. Additionally, we logged the time and the inter-vehicle distance to analyze potential reasons for the button press. This data is first stored in a text file, with further analysis performed in MATLAB.
+
+For week 8, our focus is on refining certain areas. These include fine-tuning vehicle speeds, revising the button press method for safety logging, and applying a Bézier curve to the waypoints to create smoother vehicle movement. Additional tasks include implementing a turn signal for the Tesla, adding a collision box to the truck, and creating a user manual.
 
 ## Week 8
  
