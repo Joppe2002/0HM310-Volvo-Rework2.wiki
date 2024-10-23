@@ -64,4 +64,9 @@ Another aspect we took into account was how safe the driver of the Volvo feels w
 For week 8, our focus is on refining certain areas. These include fine-tuning vehicle speeds, revising the button press method for safety logging, and applying a Bézier curve to the waypoints to create smoother vehicle movement. Additional tasks include implementing a turn signal for the Tesla, adding a collision box to the truck, and creating a user manual.
 
 ## Week 8
- 
+This week, we successfully refined several areas of the project. The speed fine-tuning for the vehicles was completed, but the Volvo cannot reach the desired 50 km/h. It currently shows 47 km/h on the screen, which is due to how Unity calculates hard-coded values into "real" speeds. After consulting with a TA, we learned that reverse-engineering the exact value required to hit 50 km/h is complex because Unity has different measurements (and thus not meters or centimeters).
+Additionally, the button press method for safety logging has been improved. Instead of using an instant press, the method now involves holding a button, where releasing it when danger is perceived triggers a "unsafe feeling". The 'L' key has been swapped with the 'up arrow' key, which is also used for acceleration. As a result, when the Volvo driver feels anxious and releases the accelerator (i.e., the up arrow key), this moment is logged as a potential safety concern.
+Efforts to implement Bezier curves to adjust the car's direction proved more challenging than expected. The changes had minimal impact, so this feature was ultimately omitted.
+A collision box was successfully added to the truck's tires to prevent the autonomous vehicle (AV) or Volvo from colliding with the truck during lane changes.
+The user manual has been added to the homepage of the wiki, providing all necessary instructions for using the simulation.
+Due to time constraints, we were unable to implement a turning signal for the AV/Tesla.
