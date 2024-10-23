@@ -22,4 +22,4 @@ Once the manuevre is completed and the AV is in front of the truck, the simulati
 
 **User manual**
 
-The game begins by pressing the "Start" (triangle) button located at the top center of the simulation screen in Unity. Pressing the 'C' key switches the point of view (POV) from third-person to first-person. The Volvo is controlled using the arrow keys: the up arrow accelerates, the down arrow decelerates or reverses, and the left and right arrows steer the vehicle left and right, respectively.
+The simulation starts by pressing the "Start" (triangle) button located at the top center of the simulation screen in Unity. Pressing the 'C' key switches the point of view (POV) from third-person to first-person. The Volvo is controlled using the arrow keys: the up arrow accelerates, the down arrow decelerates or reverses, and the left and right arrows steer the vehicle left and right, respectively.
