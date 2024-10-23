@@ -1,6 +1,6 @@
 ![image](https://github.com/user-attachments/assets/fa070154-263a-4ffa-898c-191f7c4df754)
 
-The goal of the simulation is to asses the effect of assertiveness of an autonomous vehicle (AV) on how a driving scenario is experienced by other road users. As part of human centered design, feedback from the simulation could be used to optimize the overtaking process by tweaking the AV algorithm. On the one hand a very assertive AV might best solution in a technical sense - to optimize traffic flow for example - but on the other hand, design for humans will not allow this as this could be an unpleasant experience.
+The goal of the simulation is to asses the effect of assertiveness of an autonomous vehicle (AV) on how a driving scenario is experienced by other road users. As part of human centered design, feedback from the simulation could be used to optimize the overtaking process by tweaking the AV algorithm. On the one hand a very assertive AV might best solution in a technical sense - to optimize traffic flow for example - but on the other hand, design for humans will not allow this as this could be an unpleasant experience. Furthermore, the simulation can be used to spark the discussion on the ethics of an AV briefly exceeding the legal speed limit to perform an overtake manoeuvre as this is part of the scenario. Humans often see the speed limit as a suggestion instead of a hard constrain. Incorporating this in the AV algorithm could positively influence traffic flow.  
 
 **Driving Scenario**
 
