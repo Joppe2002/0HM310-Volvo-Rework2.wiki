@@ -16,10 +16,10 @@ Finally, the AV would need to keep up the speed for the entire overtake to preve
 
 **Required Feedback**
 
-Once the manuevre is completed and the AV is in front of the truck, the simulation ends and the experiencer is asked to rate the driving scenario based on whether he/she had any issues with the AV and whether he found the manoeuvre appropriate and well executed. The feedback from this experience could be used to optimize the overtaking process by tweaking the AV software.
+Once the manuevre is completed and the AV is in front of the truck, the simulation ends and the experiencer is asked to rate the driving scenario based on whether he/she had any issues with the AV and whether he found the manoeuvre appropriate and well executed. The feedback from this experience could be used to optimize the overtaking process by tweaking the AV algorithm.
 
 ![image](https://github.com/user-attachments/assets/2033badc-4986-4487-81a0-34a03324bfe6)
 
-**Multi-User Option**
+**User manual**
 
-This concept can be made into a multi-user experience by allowing a passenger to also occupy the AV and to request feedback on how comfortable and safe the passenger felt during the overtake.
+The game begins by pressing the "Start" (triangle) button located at the top center of the simulation screen in Unity. Pressing the 'C' key switches the point of view (POV) from third-person to first-person. The Volvo is controlled using the arrow keys: the up arrow accelerates, the down arrow decelerates or reverses, and the left and right arrows steer the vehicle left and right, respectively.
